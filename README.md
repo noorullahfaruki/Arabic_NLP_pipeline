@@ -14,7 +14,7 @@ Paper: **When Does Normalization Hurt? An Empirical Ablation of Pre-Tokenization
 | **L3 (Phonetic)** | 66.10 | 35.07 |
 
 - **Ablation Notebook & Results:** [`experiments/`](./experiments/)
-- **Preprint (Zenodo DOI):** [PASTE ZENODO DOI HERE]
+-- **Preprint (Zenodo DOI):** [https://doi.org/10.5281/zenodo.25074120](https://doi.org/10.5281/zenodo.25074120)
 
 ## Repository Structure
 
