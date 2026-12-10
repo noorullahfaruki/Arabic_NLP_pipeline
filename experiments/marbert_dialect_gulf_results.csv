@@ -1,0 +1,6 @@
+task,comparison,level,f1_mean,f1_std_ddof1,gulf_sub_mean,gulf_sub_std_ddof1,ensemble_f1,ci_low,ci_high,diff,p_raw,p_holm,p_holm_str
+dialect_gulf,L0_vs_L0,0,36.0,4.58,,,37.04,32.17,41.78,0.0,1.0,1.0,1.0000
+dialect_gulf,L1_vs_L0,1,35.04,2.47,,,35.04,30.11,39.8,-2.0,0.1404,0.4212,0.4212
+dialect_gulf,L2_vs_L1,2,33.36,2.91,,,32.87,27.86,37.78,-2.17,0.1658,0.4212,0.4212
+dialect_gulf,L3_vs_L2,3,35.07,2.02,,,33.11,28.04,37.94,0.23,0.8412,0.8412,0.8412
+dialect_gulf,L3_vs_L0,3,35.07,2.02,,,33.11,28.04,37.94,-3.93,0.0128,0.0512,0.0512
