@@ -1,7 +1,20 @@
 # Arabic_NLP_pipeline
 An open-source text cleaning and normalization pipeline for Arabic NLP
 # Arabic NLP Preprocessing & Morphological Pipeline
+## Preprint & MARBERT 3-Seed Ablation Study (`experiments/`)
 
+Paper: **When Does Normalization Hurt? An Empirical Ablation of Pre-Tokenization Normalization on Arabic Sentiment Analysis and Gulf Dialect Identification**
+
+| Normalization Level | Sentiment Macro-F1 (3-Seed Mean) | Gulf Dialect Binary-F1 (3-Seed Mean) |
+| :--- | :---: | :---: |
+| **L0 (Raw)** | 66.27 | **36.00** |
+| **L1 (Light)** | **66.71** | 35.04 |
+| **L2 (MSA Orthographic)** | 65.94 | 33.36 |
+| **L3 (Phonetic)** | 66.10 | 35.07 |
+
+- **Ablation Notebook & Results:** [`experiments/`](./experiments/)
+- **Preprint (Zenodo DOI):** [PASTE ZENODO DOI HERE]
+  
 ## The Problem: The MRL Bottleneck
 Standard NLP tokenization architectures are inherently biased toward Western languages. They rely heavily on whitespace to define words. This approach completely fails when applied to Morphologically Rich Languages (MRLs) like Arabic, where prefixes (like conjunctions and prepositions) and suffixes attach directly to the root word (e.g., "وبالسيارة"). 
 
