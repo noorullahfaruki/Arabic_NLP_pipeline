@@ -18,7 +18,7 @@ Paper: **When Does Normalization Hurt? An Empirical Ablation of Pre-Tokenization
 
 ## Repository Structure
 
-- `khaleeji_normalizer.py`: 4-level (`L0`–`L3`), 14-switch rule-based `KhaleejiNormalizer` and `AblationConfig` (pure Python stdlib).
+- `khaleeji_normalizer.py`: 4-level (`L0`–`L3`), 13 ablated switches rule-based `KhaleejiNormalizer` and `AblationConfig` (pure Python stdlib).
 - `test_normalizer.py`: `pytest` unit test suite covering normalization levels, edge cases, and config guards.
 - `benchmark_fertility_f1.py`: ArSarcasm-v2 loader, tokenizer fertility diagnostics (AraBERTv02 & MARBERT), and TF-IDF + Logistic Regression Leave-One-Out ablations.
 - `train_marbert_colab.py`: 3-seed `UBC-NLP/MARBERT` fine-tuning, paired bootstrap confidence intervals, and Holm-Bonferroni significance testing.
