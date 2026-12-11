@@ -3,9 +3,9 @@ message: "If you use this code or preprint, please cite it as below."
 title: "When Does Normalization Hurt? An Empirical Ablation of Pre-Tokenization Normalization on Arabic Sentiment Analysis and Gulf Dialect Identification"
 type: software
 authors:
-- family-names: Faruki
-    given-names: Noorullah Ashikullah
-    affiliation: "Department of Artificial Intelligence and Data Science, Vivekananda Institute of Professional Studies - Technical Campus (VIPS-TC), Guru Gobind Singh Indraprastha University, New Delhi, India"
+  - family-names: Faruki
+     given-names: Noorullah Ashikullah
+     affiliation: "Department of Artificial Intelligence and Data Science, Vivekananda Institute of Professional Studies - Technical Campus (VIPS-TC), Guru Gobind Singh Indraprastha University, New Delhi, India"
 repository-code: "https://github.com/noorullahfaruki/Arabic_NLP_pipeline"
 doi: "10.5281/zenodo.25074120"
 date-released: "2026-12-11"
